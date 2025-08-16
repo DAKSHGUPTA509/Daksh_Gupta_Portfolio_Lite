@@ -1,4 +1,5 @@
 # Getting Started with Create React App
+## Link to the Portfolio Lite:https://dakshguptaportfoliolite-twcny.sevalla.page/
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
